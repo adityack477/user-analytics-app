@@ -3,7 +3,7 @@
 
 (function () {
   // the backend url - change this to your deployed backend url
-  var API_URL = "http://localhost:5000/api/events";
+  var API_URL = "https://user-analytics-app-0rt4.onrender.com/api/events";
 
   // generate a random session id or get existing one from localStorage
   function getSessionId() {
