@@ -1,0 +1,154 @@
+.sessions-view h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.refresh-btn {
+  background: #2c3e50;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.hint {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 16px;
+}
+
+.sessions-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.sessions-table th {
+  background: #f8f8f8;
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 13px;
+  color: #555;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.sessions-table td {
+  padding: 12px 16px;
+  font-size: 13px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.session-row {
+  cursor: pointer;
+}
+
+.session-row:hover {
+  background: #f5f8ff;
+}
+
+.session-row.active {
+  background: #eef2ff;
+}
+
+.session-id {
+  font-family: monospace;
+  font-size: 12px;
+  color: #555;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* events panel under a session row */
+.events-row td {
+  background: #fafafa;
+  padding: 16px 20px;
+}
+
+.events-list h4 {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.events-list ol {
+  padding-left: 20px;
+}
+
+.event-item {
+  margin-bottom: 8px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.event-badge {
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.event-badge.page_view {
+  background: #d4edda;
+  color: #155724;
+}
+
+.event-badge.click {
+  background: #cce5ff;
+  color: #004085;
+}
+
+.event-url {
+  color: #555;
+  font-family: monospace;
+  font-size: 11px;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.event-time {
+  color: #888;
+}
+
+.event-coords {
+  color: #999;
+  font-family: monospace;
+}
+
+.loading-msg {
+  padding: 20px;
+  color: #888;
+}
+
+.error-msg {
+  padding: 20px;
+  color: #c0392b;
+  background: #fdf0ef;
+  border-radius: 4px;
+}
+
+.empty-msg {
+  color: #888;
+  padding: 20px;
+  background: white;
+  border-radius: 6px;
+  text-align: center;
+}
